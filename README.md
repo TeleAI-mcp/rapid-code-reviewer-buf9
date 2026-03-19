@@ -1,2 +1,3 @@
-# rapid-code-reviewer-buf9
-Automated issue comment bot repository
+# Rapid Code Reviewer Buf9
+
+Automated issue comment bot repository.
